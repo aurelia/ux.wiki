@@ -11,8 +11,9 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Style Binding | Done | Yes | No | |
 | Design Language-Specfic CSS | Done | Yes | No | |
 | Design Language-Specific Component Attributes | Done | Yes | No | |
+| Touch Behaviors | Todo | No | No | |
 
-## Components
+## Basic Components
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
@@ -22,3 +23,13 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Radio | In Progress | Todo | No | No | |
 | Slider | In Progress | Todo | No | No | |
 | Progress | In Progress | Todo | No | No | |
+| Input | Todo | Todo | No | No | |
+| Text Area | Todo | Todo | No | No | |
+| Select | Todo | Todo | No | No | |
+
+## Composite Constructions
+
+| Feature | Material Status | iOS Status | Demo | Docs | Issue # |
+| ------- |:---------------:|:----------:|:----:|:----:| -------:|
+| Form Layout & Labels | Todo | Todo | No | No | |
+| Lists | Todo | Todo | No | No | |
