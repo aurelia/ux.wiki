@@ -7,9 +7,18 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Host Detection | Done | Yes | No | |
 | Platform Detection | Done | Yes | No | |
 | Design Language Identification | Done | Yes | No | |
+| Style Encapsulation | Done | Yes | No | |
+| Style Binding | Done | Yes | No | |
+| Design Language-Specfic CSS | Done | Yes | No | |
+| Design Language-Specific Component Attributes | Done | Yes | No | |
 
 ## Components
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
-| Button | Done | Todo | Yes | Yes | |
+| Button | In Progress | Todo | Yes | Yes | |
+| Switch | Todo | In Progress | No | No | |
+| Checkbox | In Progress | Todo | No | No | |
+| Radio | In Progress | Todo | No | No | |
+| Slider | In Progress | Todo | No | No | |
+| Progress | In Progress | Todo | No | No | |
