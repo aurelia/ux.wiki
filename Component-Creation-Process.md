@@ -2,7 +2,7 @@ If you are interested in working on a component for the UX library, we welcome y
 
 ## Select a Component
 
-Begin by identifying what component you would like to work on. You can see [this master issue]() for a list of what we have identified, what is done and what is yet to be done. Select a component you are interested in. Once you have done this, check to see if their's a Github issue already in existence that tracks that component as a feature. If there is, simply add a comment to it that states your interest in working on it. If there isn't, create a new issue and then add the comment that identifies your interest.
+Begin by identifying what component you would like to work on. You can see [this master issue](/feature-list) for a list of what we have identified, what is done and what is yet to be done. Select a component you are interested in. Once you have done this, check to see if their's a Github issue already in existence that tracks that component as a feature. If there is, simply add a comment to it that states your interest in working on it. If there isn't, create a new issue and then add the comment that identifies your interest.
 
 ## Research
 
