@@ -10,7 +10,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Style Encapsulation | Done | Yes | No | |
 | Style Binding | Done | Yes | No | |
 | Design Language-Specfic CSS | Done | Yes | No | |
-| Design Language-Specific Component Attributes | Done | Yes | No | |
+| Design Language-Specific Attributes | Done | Yes | No | |
 | CSS Reset | In Progress | No | No | |
 | Font Handling | Todo | No | No | |
 | Icon Handling | Todo | No | No | |
