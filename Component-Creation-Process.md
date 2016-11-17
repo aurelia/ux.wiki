@@ -18,4 +18,6 @@ The web is an amazing place filled with the creations of millions of talented pe
 
 Strive to avoid taking a dependency on 3rd party libraries. If you need to leverage another library, check with the project leads first. We must approve all external dependencies.
 
-## De
+## Demo and Document
+
+All components should have a demo and basic documentation. These can be one in the same, accomplished through the [app-ux-showcase]() sample.
