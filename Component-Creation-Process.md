@@ -1,5 +1,3 @@
-# Component Creation Process
-
 If you are interested in working on a component for the UX library, we welcome your contribution! Building high quality components is a lot of work but is very rewarding. This page will walk you through some of the things you'll want to do if you're interested in contributing in this way.
 
 ## Select a Component
