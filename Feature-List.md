@@ -3,7 +3,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 ## Foundation
 
 | Feature | Status | Demo | Docs | Issue # |
-| ------- |:------:|:----:|:----:| -------:|
+| ------- |:------:|:----:|:----:|:-------:|
 | Host Detection | Done | Yes | No | |
 | Platform Detection | Done | Yes | No | |
 | Design Language Identification | Done | Yes | No | |
@@ -17,7 +17,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 ## Basic Components
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
-| ------- |:---------------:|:----------:|:----:|:----:| -------:|
+| ------- |:---------------:|:----------:|:----:|:----:|:-------:|
 | Button | In Progress | Todo | Yes | Yes | [#15](/aurelia/ux/issues/15) |
 | Switch | Todo | In Progress | No | No | |
 | Checkbox | In Progress | Todo | No | No | |
@@ -31,7 +31,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 
 ## Composite Constructions
 
-| Feature | Material Status | iOS Status | Demo | Docs | Issue # |
+| Feature | Material Status | iOS Status | Demo | Docs |:Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
 | Form Layout & Labels | Todo | Todo | No | No | |
 | Lists | Todo | Todo | No | No | |
