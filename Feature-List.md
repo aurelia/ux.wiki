@@ -12,6 +12,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Design Language-Specfic CSS | Done | Yes | No | |
 | Design Language-Specific Component Attributes | Done | Yes | No | |
 | Touch Behaviors | Todo | No | No | |
+| Application Layout | Todo | No | No | |
 
 ## Basic Components
 
@@ -26,6 +27,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Input | Todo | Todo | No | No | |
 | Text Area | Todo | Todo | No | No | |
 | Select | Todo | Todo | No | No | |
+| Date/Time Picker | Todo | Todo | No | No | |
 
 ## Composite Constructions
 
