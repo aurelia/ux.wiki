@@ -26,7 +26,8 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Checkbox | In Progress | Todo | No | No | |
 | Radio | In Progress | Todo | No | No | |
 | Slider | In Progress | Todo | No | No | |
-| Progress | In Progress | Todo | No | No | |
+| Progress (Linear) | In Progress | Todo | No | No | |
+| Progress (Circular) | In Progress | Todo | No | No | |
 | Input | Todo | Todo | No | No | |
 | Text Area | Todo | Todo | No | No | |
 | Select | Todo | Todo | No | No | |
