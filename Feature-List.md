@@ -34,7 +34,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 
 ## Composite Constructions
 
-| Feature | Material Status | iOS Status | Demo | Docs |:Issue # |
+| Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
 | Form Layout & Labels | Todo | Todo | No | No | |
 | Lists | Todo | Todo | No | No | |
