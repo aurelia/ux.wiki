@@ -18,7 +18,11 @@ The web is an amazing place filled with the creations of millions of talented pe
 
 ## Implement
 
-Once you've got your research done, you can begin the implementation.
+Once you've got your research done, check in with the project leads so we can provide any thoughts we have that may help you with your work. After that, you can begin the implementation 😄 
+
+### Accessibility and Internationalization
+
+We have an amazing, global diverse community. We want to make sure that applications developed with our components meet the needs of not only our community but all their customers. As such, its important that while you implement your component, you think through accessibility early on. Additionally, consider any internationalization requirements your component may have.
 
 ### 3rd Party Libraries
 
