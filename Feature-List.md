@@ -22,7 +22,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:|:-------:|
 | Button | In Progress | Todo | Yes | Yes | [#15](/aurelia/ux/issues/15) |
-| Switch | Todo | In Progress | No | No | |
+| Switch | Todo | In Progress | No | No | [#16](https://github.com/aurelia/ux/issues/16) |
 | Checkbox | In Progress | Todo | No | No | |
 | Radio | In Progress | Todo | No | No | |
 | Slider | In Progress | Todo | No | No | |
