@@ -30,7 +30,7 @@ Strive to avoid taking a dependency on 3rd party libraries. If you need to lever
 
 ### Demo and Documentation
 
-All components should have a demo and basic documentation. These can be one in the same, accomplished through the [app-ux-showcase]() sample.
+All components should have a demo and basic documentation. These can be one in the same, accomplished through the [app-ux-showcase](https://github.com/aurelia/app-ux-showcase) sample.
 
 ## Solicit Review
 
