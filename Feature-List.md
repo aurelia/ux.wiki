@@ -12,10 +12,10 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Design Language-Specfic CSS | Done | Yes | No | |
 | Design Language-Specific Attributes | Done | Yes | No | |
 | CSS Reset | In Progress | No | No | |
-| Font Handling | Todo | No | No | |
-| Icon Handling | Todo | No | No | |
-| Touch Behaviors | Todo | No | No | |
-| Application Layout | Todo | No | No | |
+| Font Handling | Researching | No | No | |
+| Icon Handling | Researching | No | No | |
+| Touch Behaviors | Researching | No | No | |
+| Application Layout | Researching | No | No | |
 
 ## Basic Components
 
