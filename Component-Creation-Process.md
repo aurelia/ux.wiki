@@ -24,6 +24,14 @@ Once you've got your research done, you can begin the implementation.
 
 Strive to avoid taking a dependency on 3rd party libraries. If you need to leverage another library, check with the project leads first. We must approve all external dependencies.
 
-## Demo and Document
+### Demo and Document
 
 All components should have a demo and basic documentation. These can be one in the same, accomplished through the [app-ux-showcase]() sample.
+
+## Solicit Review
+
+After you believe you have the component in working order (or reach a major milestone), reach out to project leaders for review. We'll want to do a design review, code review, API review, etc. We'll probably have some feedback. After that, you can take the feedback to help in refining the component. Once you've done that, solicit our review again. We'll continue this process until it looks ready to go.
+
+## Celebrate
+
+If you've walked through the entire process, you should celebrate. It's a substantial contribution to the global community that is not merely great on your resume but helps thousands of companies and developer across the globe to do and build amazing apps.
