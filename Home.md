@@ -1,5 +1,3 @@
-## Introducing Aurelia UX
-
 In 2015 we first announced Aurelia, a modern frontend framework with an emphasis on convention over configuration, web standards and productivity. Aurelia provides the core capabilities you need to build apps, such as templating, binding, an application model, routing and dependency injection. We've also created tons of plugins for http, i18n, validation, etc. and partnered with various community groups to build even more. However, there's always been something missing so we're building [Aurelia UX](https://github.com/aurelia/ux), a completely free, open source user experience framework with higher-level capabilities, designed to bring simplicity and elegance to building cross-device, rich experiences.
 
 ## What is a User Experience Framework?
