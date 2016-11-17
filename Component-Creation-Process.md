@@ -28,7 +28,7 @@ We have an amazing, global diverse community. We want to make sure that applicat
 
 Strive to avoid taking a dependency on 3rd party libraries. If you need to leverage another library, check with the project leads first. We must approve all external dependencies.
 
-### Demo and Document
+### Demo and Documentation
 
 All components should have a demo and basic documentation. These can be one in the same, accomplished through the [app-ux-showcase]() sample.
 
