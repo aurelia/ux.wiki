@@ -17,7 +17,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Touch Behaviors | Researching | No | No | |
 | Application Layout | Researching | No | No | |
 
-## Basic Components
+## Simple Components
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:|:-------:|
@@ -33,7 +33,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Select | Todo | Todo | No | No | |
 | Date/Time Picker | Todo | Todo | No | No | |
 
-## Composite Constructions
+## Complex Components
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
