@@ -40,3 +40,11 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Form Layout & Labels | Todo | Todo | No | No | |
 | Lists | Todo | Todo | No | No | |
 | Cards | Todo | Todo | No | No | |
+
+## Integration
+
+| Feature | Status | Docs | Issue # |
+| ------- |:------:|:----:|:-------:|
+| Web | Done | Yes | |
+| Cordova | Todo | No | |
+| Electron | Todo | No | |
