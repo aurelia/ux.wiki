@@ -28,8 +28,8 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Slider | In Progress | Todo | No | No | |
 | Progress (Linear) | In Progress | Todo | No | No | |
 | Progress (Circular) | In Progress | Todo | No | No | |
-| Input | Todo | Todo | No | No | |
-| Text Area | Todo | Todo | No | No | |
+| Input | Done | Todo | Yes | Yes |[#33](https://github.com/aurelia/ux/issues/33) |
+| Text Area | Done | Todo | Yes | Yes |[#36](https://github.com/aurelia/ux/issues/36) |
 | Select | Todo | Todo | No | No | |
 | Date/Time Picker | Todo | Todo | No | No | |
 
@@ -37,7 +37,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
-| Form Layout & Labels | Todo | Todo | No | No | |
+| Form Layout & Labels | In Progress | Todo | No | No | [#40](https://github.com/aurelia/ux/issues/40) |
 | Lists | Todo | Todo | No | No | |
 | Cards | Todo | Todo | No | No | |
 
