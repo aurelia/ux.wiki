@@ -37,7 +37,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
-| Form Layout & Labels | In Progress | Todo | No | No | [#40](https://github.com/aurelia/ux/issues/40) |
+| Form Layout & Labels | Done | Todo | Yes | Yes | [#40](https://github.com/aurelia/ux/issues/40) |
 | Lists | Todo | Todo | No | No | |
 | Cards | Todo | Todo | No | No | |
 
