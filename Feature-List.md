@@ -13,7 +13,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Design Language-Specific Attributes | Done | Yes | No | |
 | CSS Reset | In Progress | No | No | |
 | Font Handling | Researching | No | No | |
-| Icon Handling | In Progress | No | No | |
+| Icon Handling | In Progress | Yes | Yes | [#54](https://github.com/aurelia/ux/issues/54) |
 | Touch Behaviors | Researching | No | No | |
 | Application Layout | Researching | No | No | |
 
@@ -23,7 +23,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | ------- |:---------------:|:----------:|:----:|:----:|:-------:|
 | Button | In Progress | Todo | Yes | Yes | [#15](/aurelia/ux/issues/15) |
 | Switch | Todo | In Progress | No | No | [#16](https://github.com/aurelia/ux/issues/16) |
-| Checkbox | In Progress | Todo | No | No | |
+| Checkbox | Done | Todo | Yes | Yes | [#22](https://github.com/aurelia/ux/issues/22) |
 | Radio | In Progress | Todo | No | No | |
 | Slider | In Progress | Todo | No | No | |
 | Progress (Linear) | In Progress | Todo | No | No | |
@@ -31,14 +31,14 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Input | Done | Todo | Yes | Yes |[#33](https://github.com/aurelia/ux/issues/33) |
 | Text Area | Done | Todo | Yes | Yes |[#36](https://github.com/aurelia/ux/issues/36) |
 | Select | Todo | Todo | No | No | |
-| Date/Time Picker | Todo | Todo | No | No | |
+| Date/Time Picker | In Progress | Todo | No | No | |
 
 ## Complex Components
 
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:| -------:|
 | Form Layout & Labels | Done | Todo | Yes | Yes | [#40](https://github.com/aurelia/ux/issues/40) |
-| Lists | Todo | Todo | No | No | |
+| Lists | Done | Todo | Yes | Yes | [#67](https://github.com/aurelia/ux/issues/67) |
 | Cards | Todo | Todo | No | No | |
 
 ## Integration
