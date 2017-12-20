@@ -11,7 +11,7 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Style Binding | Done | Yes | No | |
 | Design Language-Specfic CSS | Done | Yes | No | |
 | Design Language-Specific Attributes | Done | Yes | No | |
-| CSS Reset | In Progress | No | No | |
+| CSS Reset | In Progress | No | No | [#124](https://github.com/aurelia/ux/issues/124) |
 | Font Handling | Researching | No | No | |
 | Icon Handling | In Progress | Yes | Yes | [#54](https://github.com/aurelia/ux/issues/54) |
 | Touch Behaviors | Researching | No | No | |
