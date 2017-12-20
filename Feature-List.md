@@ -22,16 +22,16 @@ Here you will find a list of features implemented and planned for Aurelia UX. Th
 | Feature | Material Status | iOS Status | Demo | Docs | Issue # |
 | ------- |:---------------:|:----------:|:----:|:----:|:-------:|
 | Button | In Progress | Todo | Yes | Yes | [#15](/aurelia/ux/issues/15) |
-| Switch | Todo | In Progress | No | No | [#16](https://github.com/aurelia/ux/issues/16) |
+| Switch | Done| In Progress | No | No | [#16](https://github.com/aurelia/ux/issues/16) |
 | Checkbox | Done | Todo | Yes | Yes | [#22](https://github.com/aurelia/ux/issues/22) |
-| Radio | In Progress | Todo | No | No | |
+| Radio | Done | Todo | No | No |[#21](https://github.com/aurelia/ux/issues/21) |
 | Slider | In Progress | Todo | No | No | |
 | Progress (Linear) | In Progress | Todo | No | No | |
 | Progress (Circular) | In Progress | Todo | No | No | |
 | Input | Done | Todo | Yes | Yes |[#33](https://github.com/aurelia/ux/issues/33) |
 | Text Area | Done | Todo | Yes | Yes |[#36](https://github.com/aurelia/ux/issues/36) |
-| Select | Todo | Todo | No | No | |
-| Date/Time Picker | In Progress | Todo | No | No | |
+| Select | In Progress| Todo | No | No | [#19](https://github.com/aurelia/ux/issues/19) |
+| Date/Time Picker | Done | Todo | No | No | [#90](https://github.com/aurelia/ux/issues/90) |
 
 ## Complex Components
 
